@@ -1,0 +1,1 @@
+DROP FUNCTION IF EXISTS check_schedule(TEXT, TEXT[], UUID);

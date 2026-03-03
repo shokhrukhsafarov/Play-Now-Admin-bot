@@ -1,0 +1,20 @@
+# config.yaml — values are overridden by environment variables at runtime
+telegram:
+  bot_token_prod: ""
+  bot_token_test: ""
+  client_bot_token_prod: ""
+  client_bot_token_test: ""
+postgres_prod:
+  host: ""
+  port: 5432
+  user: ""
+  password: ""
+  db_name: ""
+  max_connections: 30
+postgres_test:
+  host: "localhost"
+  port: 5432
+  user: ""
+  password: ""
+  db_name: ""
+  max_connections: 30
